@@ -27,9 +27,6 @@ I build APIs that don't surprise you in production: typed all the way down, test
 > **[office-drama](https://github.com/yehia-khalil/office-drama)**: a Claude Code plugin that gives an AI agent team persistent characters, a break room and an HR desk. The drama never changes the work.
 > <br/>`Claude Code plugin` · `Skills`
 
-> **Leena** *(private)*: a self-hosted household finance assistant on a Raspberry Pi. It reads bank SMS, logs the rest through a Telegram bot, and shows budgets and goals on a dashboard, with the AI kept away from the data.
-> <br/>`Laravel 13` · `MySQL` · `Vue 3` · `Tailwind` · `Docker` · `Telegram`
-
 > **[mac-unlock](https://github.com/yehia-khalil/mac-unlock)**: unlock your Mac's lock screen with one tap on your iPhone, over Tailscale. Listens only on the tailnet, ships as a universal DMG.
 > <br/>`Swift` · `macOS` · `Tailscale`
 
@@ -37,8 +34,6 @@ I build APIs that don't surprise you in production: typed all the way down, test
 > <br/>`Laravel 13` · `Sanctum` · `Pest` · `Larastan max` · `React Native + Expo` · `MCP`
 
 > **[wakil](https://github.com/yehia-khalil/wakil)** *(paused, not actively developed)*: a native macOS workspace where an agent drives the same actions you do.
-
-**Also:** *eloquent-documents* (private), a small Laravel package for attaching documents to any Eloquent model.
 
 ---
 
